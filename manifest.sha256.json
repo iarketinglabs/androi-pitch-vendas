@@ -1,7 +1,7 @@
 {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "assets/androi-arquitetura.webp": "92d02b2027534096f85506ec2426bc47d46bf5ff869e02cfebb8abc2567d0fb7",
-  "assets/androi-pitch.css": "d262de1c2daa61b704b951da0eda4123062bba95b3357e5a7978ec4e3e88a779",
+  "assets/androi-pitch.css": "6c22935b425d12010c6279554aa53cfc69a2102c369e59dc1168637639caf70b",
+  "assets/arquitetura-camadas.webp": "e867e8421ea1ef0dc20325acb7292e04b6ae7896d4fc9b672ea444edae08a256",
   "assets/demo-androi-thumb.jpg": "12cfaadffd772b54656763469fa237154895cf4ab0242708f1160656a368c1d5",
   "assets/demo-androi.mp4": "4412498307b0ac0fd8a947208f82388dd06971c4e428a95b517d52055f7a5612",
   "assets/divider-node-line.png": "985061d4a02f7e273ecd7b0f0d857c53052e43fe70c4cc37819257a2d9e5f001",
@@ -22,7 +22,7 @@
   "assets/player.js": "daff77363648c0ef2de685aff689d6ccbbcc94d195ad2dcd17784b806ab0233a",
   "assets/pulp-paper.png": "ce05545c4e724f4762c49b92245bc7ce19b70114b0400bae2839c56f1a2f90b9",
   "assets/theme.css": "7ef85277336d67eacdb3933f3e016ab6bcb17032369513b53ebbaf7348e9a86c",
-  "index.html": "18d8a0900059e614c58581c2c621b58431af4bb291d5f7983e3fc679387641cc",
-  "presentation.pdf": "17541c00ea318f74df158acfbd7ec54f186944e4a099a18d82d6983b1f4ccd88",
+  "index.html": "e13f9b21ea5e4fa73a5371c080b7ae5e21d0e1f253e84fa249ffefd0c4b3004d",
+  "presentation.pdf": "2eac3f288bf0f65e46e2a0b3e0cc37588184486ade56202a3d7f0ba4f8f728f1",
   "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
 }
